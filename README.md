@@ -1,10 +1,15 @@
-# Знакомство с DAST v7.1
+# Знакомство с DAST v7.2
 
 ## Начальные условия
 Аналогичны [SAST Labs](https://gitlab.basealt.space/kuznetsovam/sast-labs) и рекомендуют (хотя и не требуют) предварительного выполнения последних.
 
 
 ## Changelog
+* Tue Dec 01 2026 Alexander Kuznetsov <kuznetsovam@altlinux.org> v7.2
+    - dast-5: объединен с материалами по многопоточному запуску и санитайзерам из dast-6;
+    - dast-6: новый пример воспроизведения существующего CVE в c-ares;
+    - dast-3,4: обновлены для поддержки формата из SUBMISSION.md.
+
 * Mon Oct 19 2026 Alexander Kuznetsov <kuznetsovam@altlinux.org> v7.1
     - Добавлен dast-project.
     - dast-2: обновлен для поддержки формата из SUBMISSION.md
